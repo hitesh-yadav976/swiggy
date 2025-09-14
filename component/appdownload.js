@@ -1,0 +1,14 @@
+export default function Appinfo (){
+return(
+<>
+<div>
+    <img className="mb-10" alt="App download info" 
+    src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/portal/m/seo/App_download_banner.png"></img>
+</div>
+</>
+
+)
+
+}
+
+
