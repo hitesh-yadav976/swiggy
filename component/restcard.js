@@ -27,16 +27,19 @@ export default function Restcard({ element }) {
         )}
       </div>
 
+
       {/* Text Content */}
       <div className="p-2">
         <h2 className="text-lg font-semibold truncate">{name}</h2>
         <div className="flex items-center space-x-2 text-sm text-gray-700">
           <span className="text-green-600">⭐ {rating}</span>
+          
           <span>• {time}</span>
         </div>
         <p className="text-sm text-gray-500 truncate">{cuisines}</p>
         <p className="text-sm text-gray-400">{locality}</p>
       </div>
+      <div><h1>this is the best restaurant in this area</h1></div>
     </div>
   );
 }
